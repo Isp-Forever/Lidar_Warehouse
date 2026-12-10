@@ -1,0 +1,49 @@
+{
+  "samples_per_s": 64,
+  "cell_count": 8,
+  "cell_pitch_m": 0.8,
+  "speed_m_s": 0.4,
+  "back_wall_m": 3.0,
+  "range_step_m": 0.005,
+  "frame_s": 2.0,
+  "decision": {
+    "central_fraction": [
+      0.2,
+      0.8
+    ],
+    "min_coverage": 0.7,
+    "strong_depth_m": 0.3,
+    "weak_depth_m": 0.12,
+    "occupied_fraction": 0.35,
+    "empty_fraction": 0.1,
+    "min_edge_run": 6,
+    "max_step_ratio": 1.5
+  },
+  "scenarios": {
+    "A": {
+      "seed": 2701,
+      "noise_sd_m": 0.012,
+      "drop_probability": 0.0,
+      "outlier_probability": 0.0,
+      "outlier_size_m": 0.0
+    },
+    "B": {
+      "seed": 2702,
+      "noise_sd_m": 0.025,
+      "drop_probability": 0.015,
+      "outlier_probability": 0.004,
+      "outlier_size_m": 0.35
+    },
+    "C": {
+      "seed": 2703,
+      "noise_sd_m": 0.045,
+      "drop_probability": 0.06,
+      "outlier_probability": 0.01,
+      "outlier_size_m": 0.35,
+      "gap_s": [
+        12.5,
+        13.55
+      ]
+    }
+  }
+}

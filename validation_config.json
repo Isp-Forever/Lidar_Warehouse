@@ -1,0 +1,30 @@
+{
+  "layout_seed_start": 51000,
+  "sensor_seed_start": 61000,
+  "passes": 40,
+  "occupied_probability": 0.5,
+  "occupied_kinds": [
+    "standard",
+    "shallow",
+    "edge",
+    "below_beam"
+  ],
+  "occupied_kind_probabilities": [
+    0.55,
+    0.18,
+    0.19,
+    0.08
+  ],
+  "empty_post_probability": 0.16,
+  "range_noise_sd_min_max_m": [
+    0.018,
+    0.055
+  ],
+  "drop_probability_min_max": [
+    0.015,
+    0.08
+  ],
+  "outlier_probability": 0.008,
+  "outlier_size_m": 0.35,
+  "gap_probability_per_pass": 0.4
+}

@@ -1,0 +1,109 @@
+{
+  "data_origin": "synthetic",
+  "scenarios": {
+    "A": {
+      "valid_samples": 1024,
+      "n": 1024,
+      "frames_with_snr": 8,
+      "median_frame_snr_db": 33.276956748180744,
+      "tp": 8,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "review_occupied": 0,
+      "review_empty": 0
+    },
+    "B": {
+      "valid_samples": 1008,
+      "n": 1024,
+      "frames_with_snr": 4,
+      "median_frame_snr_db": 25.28185331433709,
+      "tp": 4,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0,
+      "review_occupied": 0,
+      "review_empty": 0
+    },
+    "C": {
+      "valid_samples": 912,
+      "n": 1024,
+      "frames_with_snr": 5,
+      "median_frame_snr_db": 16.94209520157269,
+      "tp": 2,
+      "tn": 3,
+      "fp": 0,
+      "fn": 0,
+      "review_occupied": 3,
+      "review_empty": 0
+    }
+  },
+  "spectrum_A": {
+    "samples": 1024,
+    "duration_s": 16.0,
+    "df_hz": 0.0625,
+    "nyquist_hz": 32.0,
+    "base_hz": 0.5,
+    "bandwidth95_hz": 4.4375,
+    "symmetry_abs": 3.1238132782840776e-14,
+    "direct_fft_rel": 1.237573763165326e-13,
+    "inverse_max_m": 3.885780586188048e-16,
+    "parseval_rel": 1.7350505759061126e-16,
+    "peaks": [
+      {
+        "frequency_hz": 0.5,
+        "amplitude_m": 0.5087466937930276,
+        "phase_rad": -3.1176178107656387
+      },
+      {
+        "frequency_hz": 1.5,
+        "amplitude_m": 0.1702773190286098,
+        "phase_rad": 0.07806945406594173
+      },
+      {
+        "frequency_hz": 2.5,
+        "amplitude_m": 0.10125881527472773,
+        "phase_rad": -3.0225864060391117
+      }
+    ]
+  },
+  "test_BC": {
+    "tp": 6,
+    "tn": 7,
+    "fp": 0,
+    "fn": 0,
+    "review_occupied": 3,
+    "review_empty": 0
+  },
+  "central_only_C": {
+    "tp": 2,
+    "tn": 3,
+    "fp": 0,
+    "fn": 1,
+    "review_occupied": 2,
+    "review_empty": 0
+  },
+  "leakage": [
+    {
+      "duration_s": 16,
+      "window": "rect",
+      "df_hz": 0.0625,
+      "periods": 8.0,
+      "outside_percent": 2.024268109495358e-28
+    },
+    {
+      "duration_s": 15,
+      "window": "rect",
+      "df_hz": 0.06666666666666667,
+      "periods": 7.5,
+      "outside_percent": 10.114759013654746
+    },
+    {
+      "duration_s": 15,
+      "window": "hann",
+      "df_hz": 0.06666666666666667,
+      "periods": 7.5,
+      "outside_percent": 0.0891977423630864
+    }
+  ]
+}

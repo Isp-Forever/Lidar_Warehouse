@@ -1,0 +1,18 @@
+{
+  "center": {
+    "tp": 77,
+    "tn": 138,
+    "fp": 0,
+    "fn": 60,
+    "review_occupied": 38,
+    "review_empty": 7
+  },
+  "center_edge": {
+    "tp": 77,
+    "tn": 124,
+    "fp": 0,
+    "fn": 25,
+    "review_occupied": 73,
+    "review_empty": 21
+  }
+}
